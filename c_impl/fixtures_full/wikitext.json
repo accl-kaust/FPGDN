@@ -1,0 +1,12 @@
+{
+  "kind": 3,
+  "dataset": "EleutherAI/wikitext_document_level wikitext-2-raw-v1 test",
+  "model_name": "m-a-p/1.3B-100B-GatedDeltaNet-pure (revision 930ed6ae4ac629c86cb9855bb3dcb0a0974a29aa), cast to BF16 by scripts/convert_gdn_checkpoint_bf16.py",
+  "max_seq_len": 2048,
+  "documents": 62,
+  "windows": 183,
+  "scored_tokens": 314843,
+  "words": 241335,
+  "bytes": 1290527,
+  "prefix_token_id": 2
+}

@@ -1,0 +1,46 @@
+# Large inputs that you generate yourself (see README: "Prepare the inputs")
+checkpoints/
+c_impl/artifacts/
+c_impl/fixtures_decode/*.gdnstate
+
+# Native binaries
+c_impl/gdn_eval
+c_impl/packed_bf16_test
+c_impl/all_bf16_layout_test
+c_impl/host.exe
+*.o
+
+# Vitis HLS / v++ / Vivado work directories, logs and metadata
+c_impl/build.*/
+c_impl/_x/
+c_impl/_x.*/
+c_impl/.Xil/
+c_impl/.ipcache/
+c_impl/.run/
+c_impl/v++_*.log
+c_impl/v++_*.jou
+c_impl/vivado*.log
+c_impl/vivado*.jou
+c_impl/vitis_hls.log
+c_impl/xcd.log
+c_impl/xrc.log
+
+# Hardware flow records (one folder per `make run_hw`: logs, reports, the image)
+c_impl/diagnostics/
+
+# Run outputs
+c_impl/results_decode_c/
+c_impl/results_decode_hw/
+slurm-*.out
+outputs/
+results/
+
+# XRT profiling output, written to the working directory of host.exe
+device_trace_*.csv
+summary.csv
+xrt.run_summary
+*.run_summary
+
+# Python
+__pycache__/
+*.pyc
